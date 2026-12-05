@@ -25,7 +25,7 @@
     "@testing-library/react": "16.3.3",
     "@tsconfig/vite-react": "8.1.2",
     "@types/chrome": "0.3.9",
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.4",
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.3.0",
