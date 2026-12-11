@@ -24,7 +24,7 @@
     "@testing-library/jest-dom": "8.0.0",
     "@testing-library/react": "16.3.3",
     "@tsconfig/vite-react": "8.1.2",
-    "@types/chrome": "0.3.9",
+    "@types/chrome": "0.3.10",
     "@types/node": "24.19.4",
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0",
