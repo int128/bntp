@@ -17,7 +17,7 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.10",
     "@storybook/addon-vitest": "10.6.8",
     "@storybook/react": "10.6.8",
     "@storybook/react-vite": "10.6.8",
